@@ -1,0 +1,43 @@
+content:
+  - name: posts
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.markdown"
+    subfolders: false
+    fields:
+      - name: layout
+        type: string
+      - name: title
+        type: string
+      - name: date
+        type: string
+      - name: categories
+        type: string
+      - name: body
+        type: rich-text
+        options:
+          preserve:
+            - { start: "{{", end: "}}" }
+            - { start: "{%", end: "%}" }
+  - name: about
+    type: file
+    path: about.markdown
+    fields:
+      - name: layout
+        type: string
+      - name: title
+        type: string
+      - name: permalink
+        type: string
+      - name: body
+        type: rich-text
+        options:
+          preserve:
+            - { start: "{{", end: "}}" }
+            - { start: "{%", end: "%}" }
+  - name: index
+    type: file
+    path: index.markdown
+    fields:
+      - name: layout
+        type: string
