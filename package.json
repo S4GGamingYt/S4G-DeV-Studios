@@ -1,0 +1,22 @@
+{
+  "name": "s4g-dev-studios",
+  "version": "1.0.0",
+  "description": "A Commercial Website made for my games devlog...",
+  "keywords": [
+    "S4G",
+    "DeV",
+    "Website",
+    "Commercial"
+  ],
+  "license": "ISC",
+  "author": "S4G DeV",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "site": "vite --host"
+  },
+  "dependencies": {
+    "vite": "^8.4.6"
+  },
+  "devDependencies": {}
+}
