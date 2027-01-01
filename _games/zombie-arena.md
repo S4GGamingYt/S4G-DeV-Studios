@@ -1,0 +1,12 @@
+---
+title: Zombie Arena
+slug: /zombie-arena
+description: A 3D Fast-Paced Zombie Survival.
+image: /public/zombie_arena.png
+category: Action
+featured: true
+published: true
+layout: game
+permalink: /zombie-arena
+---
+A 3D Fast-Paced Zombie Survival.
