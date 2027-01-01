@@ -104,7 +104,36 @@ permalink: /
       <a href="#games"><button>Explore My Game</button></a>
     </div>
 
-    <h1 id="games" class="h1">Our Games</h1>
+    <!-- Games -->
+    <section class="games-section" id="games">
+      <div class="games-heading">
+        <h1 class="h1">Our Games</h1>
+        <a href="{{ '/games/' | relative_url }}" class="view-all">View All →</a>
+      </div>
+
+      <div class="games-grid">
+        {% assign featured_games = site.games | where: "featured", true | where:
+        "published", true %} {% for game in featured_games limit: 3 %}
+        <a href="{{ game.url | relative_url }}" class="game-card">
+          {% if game.image %}
+          <img
+            src="{{ game.image | relative_url }}"
+            alt="{{ game.title }}"
+            class="game-image"
+          />
+          {% endif %}
+
+          <div class="game-info">
+            <span class="game-category">{{ game.category }}</span>
+            <h3>{{ game.title }}</h3>
+            <p>{{ game.description }}</p>
+          </div>
+        </a>
+        {% else %}
+        <p class="no-games">New Games Coming Soon!</p>
+        {% endfor %}
+      </div>
+    </section>
 
     <script src="./js/script.js"></script>
     <script

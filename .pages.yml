@@ -92,6 +92,7 @@ content:
             - Adventure
             - Racing
             - Strategy
+            - Platformer
             - Other
 
       - name: featured
