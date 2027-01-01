@@ -23,7 +23,11 @@ permalink: /devlogs/
     <!-- Navbar -->
     <nav class="navbar md:navbar-expand bg-1">
       <div class="container-fluid">
-        <img class="favicon" src="./public/favicon.png" alt="" srcset="" />
+        <img
+          class="favicon"
+          src="{{ '/public/favicon.png' | relative_url }}"
+          alt="S4G DeV Studios"
+        />
         <a class="navbar-brand" href="#">
           S4G DeV <br />
           <span class="small-text">Studios</span></a
@@ -56,7 +60,7 @@ permalink: /devlogs/
             <ul class="nav navbar-nav me-auto">
               <li class="nav-item">
                 <a
-                  class="nav-link active"
+                  class="nav-link"
                   aria-current="page"
                   href="{{ '/' | relative_url }}"
                   ><i data-lucide="home"></i>Home</a
@@ -68,7 +72,9 @@ permalink: /devlogs/
                 >
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="{{ '/devlogs/' | relative_url }}"
+                <a
+                  class="nav-link active"
+                  href="{{ '/devlogs/' | relative_url }}"
                   ><i data-lucide="newspaper"></i>DeVlogs</a
                 >
               </li>
@@ -85,11 +91,14 @@ permalink: /devlogs/
 
     <section class="games-section">
       <div class="games-heading">
-        <h1>DEVLOGS</h1>
-        <p>Updates, development progress and behind the scenes.</p>
+        <div class="d-flex flex-column align-items-center text-center">
+          <h1 class="h1">DEVLOGS</h1>
+          <p>Updates, development progress and behind the scenes.</p>
+        </div>
+        
       </div>
 
-      <div class="devlogs-grid">
+      <div class="d-flex devlogs-grid gap-2 m-9 p-2">
         {% assign posts = site.posts %} {% for post in posts %}
 
         <a href="{{ post.url | relative_url }}" class="devlog-card">

@@ -13,7 +13,7 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "site": "vite --host"
+    "site": "jekyll serve"
   },
   "dependencies": {
     "vite": "^8.4.6"

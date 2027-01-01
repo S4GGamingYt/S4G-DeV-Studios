@@ -20,6 +20,10 @@ body {
   transition: all 0.2s;
 }
 
+.navbar { 
+  z-index: 10;
+}
+
 .navbar-brand {
   display: inline-flex;
   flex-direction: column;
@@ -168,10 +172,12 @@ body {
     border: 1px solid #292929;
     border-radius: 12px;
     text-decoration: none;
-    transition: border-color 0.3s, transform 0.3s;
+    transition: all 0.3s, transform 0.3s;
+    box-shadow: 0 0 0px var(--primary)
 }
 
 .devlog-card:hover {
+  box-shadow: 0 0 15px var(--primary);
     border-color: #FA5901;
     transform: translateY(-4px);
 }

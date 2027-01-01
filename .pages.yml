@@ -71,6 +71,11 @@ content:
         label: URL Slug
         type: string
         required: true
+      
+      - name: download_url
+        label: Game Download Link
+        type: string
+        required: true
 
       - name: description
         type: text
