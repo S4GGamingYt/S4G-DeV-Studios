@@ -3,6 +3,7 @@ title: PixelBound
 slug: pixelbound
 download_url: https://s4g-dev.itch.io/Pixelbound
 description: 2D Platformer with some twists.
+image: /public/PixelBound Banner.png
 category: Platformer
 featured: true
 published: true
