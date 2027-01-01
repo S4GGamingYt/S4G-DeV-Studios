@@ -154,3 +154,55 @@ body {
   background: linear-gradient(to right, var(--secondary), transparent);
   border-radius: 0.2rem;
 }
+
+.devlogs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.devlog-card {
+    display: block;
+    padding: 25px;
+    background: #1F1F1F;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: border-color 0.3s, transform 0.3s;
+}
+
+.devlog-card:hover {
+    border-color: #FA5901;
+    transform: translateY(-4px);
+}
+
+.devlog-date {
+    color: #FF8A3D;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 14px;
+}
+
+.devlog-info h2 {
+    color: #EDEDED;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 19px;
+    margin: 12px 0;
+}
+
+.devlog-info p {
+    color: #A0A0A0;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+.devlog-read {
+    color: #FA5901;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .devlogs-grid {
+        grid-template-columns: 1fr;
+    }
+}

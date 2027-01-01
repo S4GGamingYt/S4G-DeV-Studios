@@ -1,3 +1,9 @@
+---
+layout: null
+title: Home
+permalink: /
+---
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -57,22 +63,22 @@
                 <a
                   class="nav-link active"
                   aria-current="page"
-                  href="./index.html"
+                  href="{{ '/' | relative_url }}"
                   ><i data-lucide="home"></i>Home</a
                 >
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#games"
+                <a class="nav-link" href="{{ '#games' | relative_url }}"
                   ><i data-lucide="gamepad"></i>Games</a
                 >
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#"
+                <a class="nav-link" href="{{ '/devlogs/' | relative_url }}"
                   ><i data-lucide="newspaper"></i>DeVlogs</a
                 >
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="./about.html"
+                <a class="nav-link" href="{{ '/about/' | relative_url }}"
                   ><i data-lucide="info"></i>About</a
                 >
               </li>
