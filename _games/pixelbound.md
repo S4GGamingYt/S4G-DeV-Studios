@@ -1,0 +1,12 @@
+---
+title: PixelBound
+slug: pixelbound
+download_url: https://s4g-dev.itch.io/Pixelbound
+description: 2D Platformer with some twists.
+category: Platformer
+featured: true
+published: true
+layout: game
+permalink: /games/pixelbound
+---
+2D Platformer with some twists.
