@@ -1,3 +1,7 @@
+media:
+  input: public
+  output: /public
+
 content:
   - name: posts
     type: collection
@@ -19,6 +23,7 @@ content:
           preserve:
             - { start: "{{", end: "}}" }
             - { start: "{%", end: "%}" }
+
   - name: about
     type: file
     path: about.markdown
@@ -35,9 +40,73 @@ content:
           preserve:
             - { start: "{{", end: "}}" }
             - { start: "{%", end: "%}" }
+
   - name: index
     type: file
     path: index.markdown
     fields:
       - name: layout
         type: string
+
+  - name: games
+    label: Games
+    type: collection
+    path: _games
+    filename: "{slug}.md"
+    subfolders: false
+    view:
+      primary: title
+      fields:
+        - title
+        - category
+        - featured
+        - published
+    fields:
+      - name: title
+        label: Game Title
+        type: string
+        required: true
+
+      - name: slug
+        label: URL Slug
+        type: string
+        required: true
+
+      - name: description
+        type: text
+
+      - name: image
+        label: Game Thumbnail
+        type: image
+
+      - name: category
+        type: select
+        options:
+          values:
+            - Action
+            - Adventure
+            - Racing
+            - Strategy
+            - Other
+
+      - name: featured
+        type: boolean
+        default: false
+
+      - name: published
+        type: boolean
+        default: true
+
+      - name: layout
+        type: string
+        default: game
+
+      - name: permalink
+        type: string
+
+      - name: body
+        type: rich-text
+        options:
+          preserve:
+            - { start: "{{", end: "}}" }
+            - { start: "{%", end: "%}" }
