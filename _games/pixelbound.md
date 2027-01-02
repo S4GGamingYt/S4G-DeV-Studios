@@ -1,13 +1,13 @@
 ---
-title: PixelBound
-slug: pixelbound
-download_url: https://s4g-dev.itch.io/Pixelbound
-description: 2D Platformer with some twists.
-image: /public/PixelBound Banner.png
+title: Untitled Platformer
+slug: untitled-platformer
+download_url: https://s4g-dev.itch.io/untitled-platformer
+description: 2D Platformer.
+image: /public/Untitled Platformer Banner.png
 category: Platformer
 featured: true
 published: true
 layout: game
-permalink: /games/pixelbound
+permalink: /games/untitled-platformer
 ---
-2D Platformer with some twists.
+2D Platformer.
