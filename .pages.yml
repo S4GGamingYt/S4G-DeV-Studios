@@ -3,26 +3,47 @@ media:
   output: /public
 
 content:
-  - name: posts
-    type: collection
-    path: _posts
-    filename: "{year}-{month}-{day}-{primary}.markdown"
-    subfolders: false
+- name: posts
+  label: Posts
+  type: collection
+  path: _posts
+  filename: '{year}-{month}-{day}-{primary}.md'
+  view:
+    primary: title
     fields:
-      - name: layout
-        type: string
-      - name: title
-        type: string
-      - name: date
-        type: string
-      - name: categories
-        type: string
-      - name: body
-        type: rich-text
-        options:
-          preserve:
-            - { start: "{{", end: "}}" }
-            - { start: "{%", end: "%}" }
+      - title
+      - date
+      - categories
+  fields:
+    - name: layout
+      label: Layout
+      type: string
+      default: post
+
+    - name: title
+      label: Title
+      type: string
+      required: true
+
+    - name: date
+      label: Date
+      type: date
+      options:
+        time: true
+
+    - name: categories
+      label: Categories
+      type: string
+
+    - name: body
+      label: Body
+      type: rich-text
+      options:
+        preserve:
+          - start: '{{'
+            end: '}}'
+          - start: '{%'
+            end: '%}'
 
   - name: about
     type: file
