@@ -3,49 +3,50 @@ media:
   output: /public
 
 content:
-- name: posts
-  label: Posts
-  type: collection
-  path: _posts
-  filename: '{year}-{month}-{day}-{primary}.md'
-  view:
-    primary: title
+  - name: posts
+    label: Posts
+    type: collection
+    path: _posts
+    filename: '{year}-{month}-{day}-{primary}.md'
+    view:
+      primary: title
+      fields:
+        - title
+        - date
+        - categories
     fields:
-      - title
-      - date
-      - categories
-  fields:
-    - name: layout
-      label: Layout
-      type: string
-      default: post
+      - name: layout
+        label: Layout
+        type: string
+        default: post
 
-    - name: title
-      label: Title
-      type: string
-      required: true
+      - name: title
+        label: Title
+        type: string
+        required: true
 
-    - name: date
-      label: Date
-      type: date
-      options:
-        time: true
+      - name: date
+        label: Date
+        type: date
+        options:
+          time: true
 
-    - name: categories
-      label: Categories
-      type: string
+      - name: categories
+        label: Categories
+        type: string
 
-    - name: body
-      label: Body
-      type: rich-text
-      options:
-        preserve:
-          - start: '{{'
-            end: '}}'
-          - start: '{%'
-            end: '%}'
+      - name: body
+        label: Body
+        type: rich-text
+        options:
+          preserve:
+            - start: '{{'
+              end: '}}'
+            - start: '{%'
+              end: '%}'
 
   - name: about
+    label: About
     type: file
     path: about.markdown
     fields:
@@ -59,10 +60,13 @@ content:
         type: rich-text
         options:
           preserve:
-            - { start: "{{", end: "}}" }
-            - { start: "{%", end: "%}" }
+            - start: '{{'
+              end: '}}'
+            - start: '{%'
+              end: '%}'
 
   - name: index
+    label: Homepage
     type: file
     path: index.markdown
     fields:
@@ -73,7 +77,7 @@ content:
     label: Games
     type: collection
     path: _games
-    filename: "{slug}.md"
+    filename: '{slug}.md'
     subfolders: false
     view:
       primary: title
@@ -92,7 +96,7 @@ content:
         label: URL Slug
         type: string
         required: true
-      
+
       - name: download_url
         label: Game Download Link
         type: string
@@ -135,5 +139,7 @@ content:
         type: rich-text
         options:
           preserve:
-            - { start: "{{", end: "}}" }
-            - { start: "{%", end: "%}" }
+            - start: '{{'
+              end: '}}'
+            - start: '{%'
+              end: '%}'
