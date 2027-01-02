@@ -26,7 +26,7 @@ permalink: /
   </head>
   <body>
     <!-- Navbar -->
-    <nav class="navbar md:navbar-expand bg-1">
+    <nav class="navbar md:navbar-expand bg-1" data-bs-theme="dark">
       <div class="container-fluid">
         <img class="favicon" src="./public/favicon.png" alt="" srcset="" />
         <a class="navbar-brand" href="#">
@@ -113,8 +113,8 @@ permalink: /
 
       <div class="games-grid">
         {% assign featured_games = site.games | where: "featured", true | where:
-        "published", true %} {% for game in featured_games limit: 3 %}
-        <a href="{{ game.url | relative_url }}" class="game-card">
+        "published", true %} {% for game in featured_games limit: 4 %}
+        <a href="{{ '/games/' | relative_url }}" class="game-card">
           {% if game.image %}
           <img
             src="{{ game.image | relative_url }}"

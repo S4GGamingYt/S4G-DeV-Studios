@@ -367,3 +367,134 @@ body {
     height: 230px;
   }
 }
+
+.post-container {
+    width: min(900px, 90%);
+    margin: 60px auto;
+}
+
+.post-back {
+    display: inline-block;
+    margin-bottom: 35px;
+    color: #FF8A3D;
+    font-family: 'Inter', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.post-back:hover {
+    color: #FA5901;
+}
+
+.post-header {
+    padding-bottom: 30px;
+    margin-bottom: 35px;
+    border-bottom: 1px solid #292929;
+}
+
+.post-category {
+    display: inline-block;
+    padding: 5px 12px;
+    margin-bottom: 18px;
+    color: var(--primary);
+    background: rgba(250, 89, 1, 0.12);
+    border: 1px solid rgba(250, 89, 1, 0.4);
+    border-radius: 4px;
+    font-family: 'Inter', sans-serif;
+    text-transform: capitalize;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.post-header h1 {
+    color: #EDEDED;
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(28px, 5vw, 42px);
+    font-weight: 700;
+    margin: 0 0 15px;
+}
+
+.post-date {
+    color: #A0A0A0;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+}
+
+.post-content {
+    color: #CFCFCF;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.9;
+}
+
+.post-content h1,
+.post-content h2,
+.post-content h3,
+.post-content h4 {
+    color: #EDEDED;
+    font-family: 'Inter', sans-serif;
+    margin-top: 35px;
+    margin-bottom: 15px;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.post-content a {
+    color: #FF8A3D;
+    text-decoration: none;
+}
+
+.post-content a:hover {
+    color: #FA5901;
+}
+
+.post-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.post-content pre {
+    padding: 20px;
+    overflow-x: auto;
+    background: #1F1F1F;
+    border: 1px solid #333;
+    border-radius: 8px;
+}
+
+.post-content code {
+    color: #FF8A3D;
+}
+
+.post-content blockquote {
+    padding: 12px 20px;
+    border-left: 3px solid #FA5901;
+    background: #171717;
+    color: #A0A0A0;
+}
+
+.post-footer {
+    margin-top: 50px;
+    padding-top: 25px;
+    border-top: 1px solid #292929;
+}
+
+.post-footer a {
+    color: #FF8A3D;
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+hr {
+  width: 95%;
+  margin: 0 auto;
+  margin-top: -1.5rem;
+  margin-bottom: -1.5rem;
+  border: 0.2rem solid;
+  border-radius: 0.4rem;
+}
